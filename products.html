@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products - LAD LUXE Cosmetics</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+.search-box{
+    text-align:center;
+    margin:30px;
+}
+
+.search-box input{
+    width:350px;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+.categories{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.categories button{
+    margin:8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>LAD LUXE Cosmetics</h1>
+<p>Our Premium Collection</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<div class="search-box">
+    <input type="text" id="searchInput"
+    placeholder="Search products..."
+    onkeyup="searchProducts()">
+</div>
+
+<div class="categories">
+<button>Lipstick</button>
+<button>Foundation</button>
+<button>Serum</button>
+<button>Perfume</button>
+</div>
+
+<div class="product-grid">
+<div class="card">
+
+    <div style="
+    background:red;
+    color:white;
+    padding:5px;
+    width:70px;
+    border-radius:5px;
+    margin:auto;
+    ">
+    30% OFF
+    </div>
+
+    <a href="product.html">
+        <img src="images/cherry blossom.jpeg" alt="Cherry Blossom Matte Lipstick">
+    </a>
+
+    <h2>
+        <a href="product.html" style="text-decoration:none;color:#d63384;">
+            Cherry Blossom Matte Lipstick
+        </a>
+    </h2>
+
+    <p style="color:gold;font-size:20px;">★★★★★</p>
+    <p>(4.9/5)</p>
+
+    <p class="price">₹499</p>
+
+    <button onclick="addToCart('Cherry Blossom Matte Lipstick',499,'images/cherry blossom - Copy.jpeg')">
+        Add to Cart
+    </button>
+
+    <button onclick="window.location.href='checkout.html'">
+        Buy Now
+    </button>
+
+</div>
+
+<div class="card">
+
+    <div style="
+    background:red;
+    color:white;
+    padding:5px;
+    width:70px;
+    border-radius:5px;
+    margin:auto;">
+    20% OFF
+    </div>
+
+    <a href="foundation.html">
+        <img src="images/silk glow.jpeg" alt="Silk Glow Foundation">
+    </a>
+
+    <h2>
+        <a href="foundation.html" style="text-decoration:none;color:#d63384;">
+            Silk Glow Foundation
+        </a>
+    </h2>
+
+    <p style="color:gold;font-size:20px;">★★★★★</p>
+    <p>(4.8/5)</p>
+
+    <p class="price">₹899</p>
+
+   <button onclick="addToCart('Silk Glow Foundation',899,'images/silk glow - Copy.jpeg')">
+        Add to Cart
+    </button>
+
+    <button onclick="window.location.href='checkout.html'">
+        Buy Now
+    </button>
+
+</div>
+
+<div class="card">
+
+    <div style="
+    background:red;
+    color:white;
+    padding:5px;
+    width:70px;
+    border-radius:5px;
+    margin:auto;">
+    25% OFF
+    </div>
+
+    <a href="serum.html">
+        <img src="images/vitamin c face serum.jpeg" alt="Vitamin C Face Serum">
+    </a>
+
+    <h2>
+        <a href="serum.html" style="text-decoration:none;color:#d63384;">
+            Vitamin C Face Serum
+        </a>
+    </h2>
+
+    <p style="color:gold;font-size:20px;">★★★★★</p>
+    <p>(4.9/5)</p>
+
+    <p class="price">₹799</p>
+
+    <button onclick="addToCart('Vitamin C Face Serum',799,'images/vitamin c face serum - Copy.jpeg')">
+        Add to Cart
+    </button>
+
+    <button onclick="window.location.href='checkout.html'">
+        Buy Now
+    </button>
+
+</div>
+
+<div class="card">
+
+    <div style="
+    background:red;
+    color:white;
+    padding:5px;
+    width:70px;
+    border-radius:5px;
+    margin:auto;">
+    15% OFF
+    </div>
+
+    <a href="perfume.html">
+        <img src="images/sandal wood perfume.jpeg" alt="Sandal Wood Perfume">
+    </a>
+
+    <h2>
+        <a href="perfume.html" style="text-decoration:none;color:#d63384;">
+            Sandal Wood Perfume
+        </a>
+    </h2>
+
+    <p style="color:gold;font-size:20px;">★★★★★</p>
+    <p>(4.7/5)</p>
+
+    <p class="price">₹1299</p>
+
+    <button onclick="addToCart('Sandal Wood Perfume',1299,'images/sandal wood perfume - Copy.jpeg')">
+        Add to Cart
+    </button>
+
+    <button onclick="window.location.href='checkout.html'">
+        Buy Now
+    </button>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 LAD Luxe Cosmetics</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
